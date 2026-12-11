@@ -1,0 +1,38 @@
+# Generated with OpenCite (https://imageomics.github.io/OpenCite/) version 1.0.0
+abstract: >-
+  The FAIR² Drones Data Standard provides a comprehensive framework for documenting drone-based wildlife datasets, ensuring they are Findable, Accessible, Interoperable, and Reusable, AI-Ready and are compliant with Darwin Core biodiversity data standards.
+authors:
+- family-names: "Kline"
+  given-names: "Jenna"
+  orcid: "https://orcid.org/0009-0006-7301-5774"
+- family-names: "Campolongo"
+  given-names: "Elizabeth G"
+  orcid: "https://orcid.org/0000-0003-0846-2413"
+cff-version: 1.2.0
+date-released: "2026-12-14"
+identifiers:
+  - description: "The GitHub release URL of tag v1.1.0."
+    type: url
+    value: "https://github.com/imageomics/fair_drones/releases/tag/v1.1.0"
+  - description: "The GitHub URL of the commit tagged with <tag-name>."
+    type: url
+    value: "https://github.com/Imageomics/fair_drones/tree/<commit-hash>" # Update on release
+keywords:
+  - "imageomics"
+  - "ai-ready"
+  - "animal-behavior"
+  - "dataset-documentation"
+  - "drone"
+  - "ecology"
+  - "fair"
+  - "fair-drones"
+  - "metadata-standards"
+  - "robotics"
+  - "standards"
+  - "uav"
+license: "CC0-1.0"
+message: "If you find this work helpful in your research, please cite this work and the associated references."
+repository-code: "https://github.com/imageomics/fair_drones"
+title: "FAIR² Drones Data Standard"
+version: "1.1.0"
+type: software
