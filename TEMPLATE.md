@@ -15,13 +15,14 @@ task_categories:
   # Add others: image-segmentation, object-tracking, keypoint-detection, etc., see key list at https://github.com/huggingface/huggingface.js/blob/main/packages/tasks/src/pipelines.ts
 
 tags:
+  - fair-drones
+  - ai-fair
   - biology
   - ecology
   - wildlife-monitoring
   - drone
   - uav
   - aerial-imagery
-  - fair-drones
   # Add specific tags: your species, habitat type, location, etc.
 
 size_categories: 
@@ -781,7 +782,7 @@ Things to consider while working with the dataset. For instance, maybe there are
 ```bibtex
 @misc{yourdataset2024,
   author = {Last, First and Last, First},
-  title = {Dataset Title},
+  title = {Dataset Title (Revision <short-commit-hash>)},  # Ex: "KABR Behavior Telemetry: Frame-Level Drone Wildlife Monitoring Dataset (Revision 8fd2f5e)"
   year = {2024},
   publisher = {Hugging Face},
   url = {https://huggingface.co/datasets/your-org/your-dataset},
@@ -802,12 +803,16 @@ Things to consider while working with the dataset. For instance, maybe there are
 }
 ```
 
-**FAIR² Drones Drone Data Standard:**
+**FAIR² Drones Data Standard:**
 ```bibtex
-@article{kline2025wildfair,
-  title = {FAIR² Drones: An AI-Ready Standard for Cross-Domain Wildlife Drone Datasets},
-  author = {Kline, Jenna and others},
-  year = {2025},
+@software{kline2026fair_drones,
+  title = {{FAIR² Drones Data Standard}},
+  author = {Kline, Jenna and Campolongo, Elizabeth},
+  month = {dec},
+  year = {2026},
+  version = {1.1.0},
+  license = {CC0-1.0},
+  url = {https://github.com/Imageomics/fair_drones},
   doi = {10.XXXX/XXXXX}
 }
 ```
@@ -908,9 +913,9 @@ For questions about this dataset:
 
 **Version History:**
 
-- v1.0.0 (YYYY-MM-DD): Initial release
 - [Future versions as dataset is updated]
+- v1.0.0, [Revision <short-commit-hash>](<link to repo at commit hash>) (YYYY-MM-DD): Initial release
 
 ---
 
-*This dataset card follows the FAIR² Drone Data Standard (Kline et al., 2025) and extends the [Imageomics dataset card template](https://imageomics.github.io/Imageomics-guide/wiki-guide/HF_DatasetCard_Template_mkdocs/).*
+*This dataset card follows the [FAIR² Drone Data Standard (Kline and Campolongo, 2026)](https://github.com/Imageomics/fair_drones) and extends the [Imageomics dataset card template](https://imageomics.github.io/Imageomics-guide/wiki-guide/HF_DatasetCard_Template_mkdocs/).*
