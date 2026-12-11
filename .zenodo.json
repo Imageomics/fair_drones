@@ -1,0 +1,45 @@
+{
+  "creators": [
+    {
+      "name": "Kline, Jenna",
+      "orcid": "0009-0006-7301-5774",
+      "affiliation": "The Ohio State University"
+    },
+    {
+      "name": "Campolongo, Elizabeth G",
+      "orcid": "0000-0003-0846-2413",
+      "affiliation": "The Ohio State University"
+    }
+  ],
+  "upload_type": "software",
+  "description": "The FAIR² Drones Data Standard provides a comprehensive framework for documenting drone-based wildlife datasets, ensuring they are Findable, Accessible, Interoperable, and Reusable, AI-Ready and are compliant with Darwin Core biodiversity data standards.",
+  "keywords": [
+    "imageomics",
+    "ai-ready",
+    "animal-behavior",
+    "dataset-documentation",
+    "drone",
+    "ecology",
+    "fair",
+    "fair-drones",
+    "metadata-standards",
+    "robotics",
+    "standards",
+    "uav"
+  ],
+  "title": "FAIR² Drones Data Standard",
+  "version": "1.1.0",
+  "license": "CC0-1.0",
+  "publication_date": "2026-12-14",
+  "grants": [
+    {
+      "id": "021nxhr62::2118240"
+    }
+  ],
+  "references": [
+    "Campolongo, E. G., Thompson, M. J., Zhang, N., Duan, Y., Bradley, J., & Lapp, H. (2026). Imageomics Guide (Version 2.3.1) [Computer software]. https://doi.org/10.5281/zenodo.17817610",
+    "Campolongo, E. G., Sokol, E. R., Downs, M., Glenne, G., Maurer, G. E., Record, S., … Berger-Wolf, T. (2026). From FAIR to AI-FAIR Metadata-First Infrastructure for AI-Enabled Science. arXiv [Cs.AI]. Retrieved from http://arxiv.org/abs/2611.03327",
+    "Guralnick, R., Walls, R., & Jetz, W. (2018). Humboldt Core—toward a standardized capture of biological inventories for biodiversity monitoring, modeling and assessment. Ecography, 41(5), 713–725. https://doi.org/10.1111/ecog.02942",
+    "Huerta, E. A., Blaiszik, B., Brinson, L. C., Bouchard, K. E., Diaz, D., Doglioni, C., Duarte, J. M., Emani, M., Foster, I., Fox, G., Harris, P., Heinrich, L., Jha, S., Katz, D. S., Kindratenko, V., Kirkpatrick, C. R., Lassila-Perini, K., Madduri, R. K., Neubauer, M. S., ... Zhu, R. (2023). FAIR for AI: An interdisciplinary and international community building perspective. Scientific Data, 10(1), Article 487. https://doi.org/10.1038/s41597-023-02298-6"
+  ]
+}

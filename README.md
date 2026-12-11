@@ -2,7 +2,7 @@
 
 **A unified metadata standard for drone-based wildlife datasets**
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: CC0 1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
 
@@ -83,8 +83,9 @@ Many datasets require processing raw telemetry and metadata before documentation
 4. **Statistics Calculation**: Compute coverage metrics, annotation counts, and class distributions
 
 ## Worked Example
-See the [Kenyan Animal Behavior Recognition Dataset with Telemetry](https://huggingface.co/datasets/imageomics/kabr-behavior-telemetry) for an example dataset that is FAIR² Drones compliant.
-See also the [KABR processing scripts](https://github.com/Imageomics/kabr-behavior-telemetry/tree/main/scripts) for Python examples of GPS extraction, event aggregation, and Darwin Core generation.
+See the [Kenyan Animal Behavior Recognition Dataset with Telemetry](https://huggingface.co/datasets/imageomics/kabr-behavior-telemetry) for an example dataset that is FAIR² Drones compliant. Additional examples will be added to the [FAIR^2 Drones Hugging Face collection](https://huggingface.co/collections/imageomics/fair2-drones) as they become available.
+
+See the [KABR processing scripts](examples/kabr/scripts) for Python scripts for GPS extraction, event aggregation, and Darwin Core generation.
 
 ## Target Audiences
 
@@ -96,17 +97,7 @@ See also the [KABR processing scripts](https://github.com/Imageomics/kabr-behavi
 
 ## Citation
 
-If you use this standard or template, please cite:
-
-```bibtex
-@misc{fair_drone_standard,
-  title={FAIR² Drones Data Standard for Wildlife Datasets},
-  author={Jenna Kline, Elizabeth Campolongo},
-  year={2026},
-  publisher={GitHub},
-  howpublished={\\url{https://github.com/Imageomics/fair_drones}}
-}
-```
+If you use this standard or template, please cite this repository using the "Cite this repository" option in the sidebar.
 
 ## Contributing
 
@@ -116,10 +107,6 @@ We welcome contributions to improve and extend this standard:
 - Submit example dataset cards
 - Propose extensions for additional domains or modalities
 - Contribute validation tools and utilities
-
-## License
-
-This standard and documentation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Acknowledgements
 
@@ -139,4 +126,4 @@ For questions, comments, or concerns:
 
 ---
 
-**Project Status**: Active development | Version 1.0 (2025)
+**Project Status**: Active development | Version 1.1.0 (2026)
