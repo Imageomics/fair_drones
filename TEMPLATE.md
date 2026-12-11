@@ -21,7 +21,7 @@ tags:
   - drone
   - uav
   - aerial-imagery
-  - FAIR^2-drone
+  - fair-drones
   # Add specific tags: your species, habitat type, location, etc.
 
 size_categories: 
