@@ -2,7 +2,8 @@
 
 **A unified metadata standard for drone-based wildlife datasets**
 
-[![License: CC0 1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![License: CC0 1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) [![DOI](https://zenodo.org/badge/github/1094666437.svg)](https://doi.org/10.5281/zenodo.25212300)
+
 
 ---
 
