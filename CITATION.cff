@@ -14,9 +14,9 @@ identifiers:
   - description: "The GitHub release URL of tag v1.1.0."
     type: url
     value: "https://github.com/imageomics/fair_drones/releases/tag/v1.1.0"
-  - description: "The GitHub URL of the commit tagged with <tag-name>."
+  - description: "The GitHub URL of the commit tagged with v1.1.0."
     type: url
-    value: "https://github.com/Imageomics/fair_drones/tree/<commit-hash>" # Update on release
+    value: "https://github.com/Imageomics/fair_drones/tree/02e09ba6de1b7abd4a0d9cbc4986e65ebdecf717" # Update on release
 keywords:
   - "imageomics"
   - "ai-ready"
@@ -36,3 +36,4 @@ repository-code: "https://github.com/imageomics/fair_drones"
 title: "FAIR² Drones Data Standard"
 version: "1.1.0"
 type: software
+doi: "10.5281/zenodo.25212300"
