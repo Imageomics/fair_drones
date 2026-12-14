@@ -813,7 +813,7 @@ Things to consider while working with the dataset. For instance, maybe there are
   version = {1.1.0},
   license = {CC0-1.0},
   url = {https://github.com/Imageomics/fair_drones},
-  doi = {10.XXXX/XXXXX}
+  doi = {10.5281/zenodo.25212300}
 }
 ```
 
