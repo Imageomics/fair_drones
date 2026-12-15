@@ -16,6 +16,7 @@
   "keywords": [
     "imageomics",
     "ai-ready",
+    "ai-fair",
     "animal-behavior",
     "dataset-documentation",
     "drone",
@@ -28,9 +29,9 @@
     "uav"
   ],
   "title": "FAIR² Drones Data Standard",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "license": "CC0-1.0",
-  "publication_date": "2026-12-14",
+  "publication_date": "2026-12-15",
   "grants": [
     {
       "id": "021nxhr62::2118240"
