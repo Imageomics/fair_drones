@@ -14,9 +14,9 @@ identifiers:
   - description: "The GitHub release URL of tag v1.1.1."
     type: url
     value: "https://github.com/imageomics/fair_drones/releases/tag/v1.1.1"
-  - description: "The GitHub URL of the commit tagged with v1.1.0."
+  - description: "The GitHub URL of the commit tagged with v1.1.1."
     type: url
-    value: "https://github.com/Imageomics/fair_drones/tree/02e09ba6de1b7abd4a0d9cbc4986e65ebdecf717" # Update on release
+    value: "https://github.com/Imageomics/fair_drones/tree/60ce84844307aecb2114456dd2374ccf1a279b69" # Update on release
 keywords:
   - "imageomics"
   - "ai-ready"
