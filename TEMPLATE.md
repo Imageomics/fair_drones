@@ -810,7 +810,7 @@ Things to consider while working with the dataset. For instance, maybe there are
   author = {Kline, Jenna and Campolongo, Elizabeth},
   month = {dec},
   year = {2026},
-  version = {1.1.0},
+  version = {1.1.1},
   license = {CC0-1.0},
   url = {https://github.com/Imageomics/fair_drones},
   doi = {10.5281/zenodo.25212300}
