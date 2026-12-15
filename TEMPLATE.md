@@ -914,7 +914,7 @@ For questions about this dataset:
 **Version History:**
 
 - [Future versions as dataset is updated]
-- v1.0.0, [Revision <short-commit-hash>](<link to repo at commit hash>) (YYYY-MM-DD): Initial release
+- v1.0.0, [Revision <short-commit-hash>](<link to repo at commit hash>), **DOI:** 10.XXXXX/hf/XXXX (YYYY-MM-DD): Initial release
 
 ---
 
