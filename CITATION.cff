@@ -9,17 +9,18 @@ authors:
   given-names: "Elizabeth G"
   orcid: "https://orcid.org/0000-0003-0846-2413"
 cff-version: 1.2.0
-date-released: "2026-12-14"
+date-released: "2026-12-15"
 identifiers:
-  - description: "The GitHub release URL of tag v1.1.0."
+  - description: "The GitHub release URL of tag v1.1.1."
     type: url
-    value: "https://github.com/imageomics/fair_drones/releases/tag/v1.1.0"
+    value: "https://github.com/imageomics/fair_drones/releases/tag/v1.1.1"
   - description: "The GitHub URL of the commit tagged with v1.1.0."
     type: url
     value: "https://github.com/Imageomics/fair_drones/tree/02e09ba6de1b7abd4a0d9cbc4986e65ebdecf717" # Update on release
 keywords:
   - "imageomics"
   - "ai-ready"
+  - "ai-fair"
   - "animal-behavior"
   - "dataset-documentation"
   - "drone"
@@ -34,6 +35,6 @@ license: "CC0-1.0"
 message: "If you find this work helpful in your research, please cite this work and the associated references."
 repository-code: "https://github.com/imageomics/fair_drones"
 title: "FAIR² Drones Data Standard"
-version: "1.1.0"
+version: "1.1.1"
 type: software
 doi: "10.5281/zenodo.25212300"
